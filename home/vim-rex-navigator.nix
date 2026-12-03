@@ -2,6 +2,6 @@
 { pkgs, inputs }:
 pkgs.vimUtils.buildVimPlugin {
   pname = "vim-rex-navigator";
-  version = "unstable-2026-10-18";
+  version = "unstable-2026-11-26";
   src = inputs.vim-rex-navigator;
 }

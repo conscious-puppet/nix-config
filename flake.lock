@@ -400,11 +400,11 @@
     "vim-rex-navigator": {
       "flake": false,
       "locked": {
-        "lastModified": 1792322556,
-        "narHash": "sha256-1a/swQezDuvDLo5ka1YQ72a8yxL9nniMTUUvg37Jpl0=",
+        "lastModified": 1795690764,
+        "narHash": "sha256-2/E509ao8hMA2dcl4UPl9OhoxAOly2DZZkeCXsDzlZ0=",
         "owner": "pankrashin",
         "repo": "vim-rex-navigator",
-        "rev": "4431527aa7c39923456427c3f92ee34ad1bd608b",
+        "rev": "54c07b13b47648a8767d5402897ca41c0f9902ed",
         "type": "github"
       },
       "original": {
